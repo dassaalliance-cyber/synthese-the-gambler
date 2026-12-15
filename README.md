@@ -23,7 +23,7 @@ Ce qui est important pour ce public : Etre activement entrainer dans l'univers d
 
 | Installation ou expérience comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
 |The queen's ball: a bridgerton experience|costumes, musique, decors immersifs,interactions| une soiree thematique|il est vrai que j'ai aussi un theme mais elle est enrichie avec des defis/paris a accomplir|
-| fubar? | ... | ... | ... |
+| Disney World | ... | ... | ... |
 | meow wolf ou disney world? | exploration libre et grande |privilegie l'exploration| je melange exploration, acteurs et jeux |
 
 ## 2. Le concept
@@ -39,23 +39,23 @@ Ce qui est important pour ce public : Etre activement entrainer dans l'univers d
 - **Engagement sensoriel** (quels sens sont sollicités ?) : la vue, l'ouie, le toucher
 - **Conception spatiale** (quel parcours les visiteurs suivent-ils ?) : la reception, le premier salon, le second salon, la salle finale
 - **Signaux visuels et sonores** : le premier salon a des couleurs sombres, lumiere rouge, musique mysterieuse. la seconde a des couleurs un peu plus contraste/vives, lumieres dynamiques et des sons inspires des jeux d'arcade. la derniere salles est le melange des deux
-- **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : ils peuvent jouer avec des cartes, des et jetons, jouer a des jeux numeriques, obtenir des indices/infos...
+- **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : ils peuvent jouer avec cartes, dés et jetons, jouer a des jeux numeriques, obtenir des indices/infos etc.
 - **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) : fils cacher derriere des structure, les capteurs/bouton sont incorpore au decors
-- **Narration** (quelle est l'histoire ou le thème ?) : ...
+- **Narration** (quelle est l'histoire ou le thème ?) : C'est l'histoire de deux frères qui gèrent un fameux casino. Le truc c'est qu,a la place de devoir parier de l'argent tu te retrouve a parier ton ame.
 
 ### En quoi le concept répond aux attentes du public
 
-vous retrouverez divertissement, exploration et participation/nteraction. le public fais partie a par entiere de l'histoire...
+vous retrouverez divertissement, exploration et participation/interactivité. Le public fais partie à par entière de l'histoire.
 
 ## 3. La direction artistique (moodboard)
 
 Insérez l'image ici
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Casino retro ...
-    - Quel est le lien avec le projet? env. luxueux et mysterieux.?
-- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : cinzel bold et regular
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et lumineuse : ...?
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Casino retro/
+    - Quel est le lien avec le projet? env. luxueux et mysterieux/
+- Typographies (au moins 2 graisses, pour la signalisation et les consignes) : cinzel / l: bold et regular
+    - Quel est le lien avec le projet? Elle donne une apparence luxueuse et ancienne/
+- Ambiance sonore et lumineuse : Ambiance plus jazz rétro et relax dans la première salle. Ambiance plus électrique dans la seconde pour rappeler les salles de jeux vidéos et rétro.
 
 ## 4. La maquette
 
@@ -75,55 +75,55 @@ Insérez l'image ici
 
 ### Préproduction
 
-- Tâche : developer l'histoire, les persos, les regles
-- Tâche : creer les plans des salles, les maquettes et les interfaces
-- Tâche : equipement necessaires et faire des tests
+- Tâche : développer l'histoire, les persos, les règles, les énigmes et les interations
+- Tâche : creer les plans des salles, coordonner les déplacements et l'emplacement des équipements
+- Tâche : créer des prototypes/maquettes? des différents jeux et énigmes et planifier le matériel nécessaire.
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Production
 
-- Tâche : construire et amenager les salles
-- Tâche : creer les accesoires, les interfaces...?
-- Tâche : installer les equipements sonores lumineux et interactifs
+- Tâche : créer le matériel (si nécessaire), le décor, les dialogues ainsi que les effets sonores et visuels
+- Tâche : développer les systèmes intéractifs
+- Tâche : installer les équipements ( écrans, électronique, décor et le système d'éclairage et de son)
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Assembler les décors et équipements et aménager les salles
+- Tâche : Ajuster les éléments pour assurer leur bon fonctionnement
+- Tâche : faire tester l'installation 
 - Intervenants : ...
 - Livrable de fin de phase : ...
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
+- Tâche : Assurer le bon fonctionnement de l'équipement
+- Tâche : superviser, accompagner et intervenir en cas de problème
+- Tâche : Démonter l'installation, ranger le matériel
 - Intervenants : ...
 - Livrable (ou mesure de succès) : ...
 
 ### Les risques et la sécurité
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Un écran , un capteur ou un système ne fonctionnent pas. (solution : Vérifier le matériel avant chaque session ainsi prévoir de l'équipements de rechange.)
+- Risque 2 :  (solution : ...)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 10$ | Remerciements ... |
+| 30$ | remerciements et carte de membre du casino |
+| 50$ | remerciements + carte de membre du casino + session prive? |
 
 - Promotion de la campagne (1 stratégie) : creer une courte videos montrant assez mais pas trop pour hook le viewer et le diffuser sur insta et tiktok (pourquoi elle rejoint le public cible : ...)
 
 ## 7. La conclusion
 
 - Ce qui rend le projet innovant : sa melange escape game avec installation interactive
-- Ce qui le distingue de la concurrence : ...
+- Ce qui le distingue de la concurrence : Contrairement a une installation interactive classique comme moew wolf les joueurs participent activement à l'installation (il doivent résoudre des énigmes pour sortir d'une pièce
 - Pourquoi il pourrait attirer des contributeurs : ...
 
 ## 8. Sources et crédits
