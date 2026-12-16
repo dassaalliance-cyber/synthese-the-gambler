@@ -15,7 +15,7 @@ Ce qui est important pour ce public : Être activement entrainé dans l'univers 
 
 ### Le lieu
 
-- Où l'installation est présentée (musée, salle, extérieur) : L'installation sera présenté dans une salle intérieure.
+- Où l'installation est présentée (musée, salle, extérieur) : L'installation sera présenté dans des salles intérieures.
 - Contraintes du lieu (superficie, éclairage, électricité, accès) :
 - Il y aura plusieurs pièces.
 - Il faut s'occuper de l'éclairage de chacune des pièces.
@@ -26,7 +26,7 @@ Ce qui est important pour ce public : Être activement entrainé dans l'univers 
 ### La concurrence
 
 | Installation ou expérience comparable | Ses forces | Ses faiblesses | Ce qui nous distingue |
-| The queen's ball: a bridgerton experience | Les costumes, la musique, le décor immersif et les interactions | C'est une simple soirée thématique | Il est vrai que j'ai aussi un thème sur lequel je me base, mais elle est enrichie avec des défis et paris à accomplir |
+| The queen's ball: a bridgerton experience |Les costumes, la musique, le décor immersif et les interactions | C'est une simple soirée thématique | Il est vrai que j'ai aussi un thème sur lequel je me base, mais elle est enrichie avec des défis et paris à accomplir |
 | FUBAR | Immersion poussée, décor élaboré et interactions avec des acteurs | Coût de production élevés | "The Gamblers" va plutôt vers les jeux psychologiques, les énigmes et la compétition alors que le concept principal de FUBAR est un restaurant |
 | meow wolf | Exploration libre | Privilégie l'exploration | "The Gamblers" mélange exploration, acteurs et jeux |
 
@@ -34,7 +34,7 @@ Ce qui est important pour ce public : Être activement entrainé dans l'univers 
 
 - Description et intrigue (ou thème) :
 - Inspiré de la série "JoJo's Bizzare adventure" c'est une installation qui entraine les visiteurs dans un univers interactif et immersif. Chaque frère possèdent leur propre salon qui reflète leur personnalité. Le premier et basé sur la manipulation, le bluff et la pression psychologique (vibe casino vintage classique) alors que le second sera plus stratégique/logique (style arcade rétro).
-- Durée de l'expérience et nombre de visiteurs en même temps : Ça va durer de 45-60min, 4-8 personnes par visites.
+- Durée de l'expérience et nombre de visiteurs en même temps : Ça va durer de 45-60min, 4-8 personnes par visite.
 - Opérateur ou acteur nécessaire : Deux opérateurs qui s'occupe de tout ce qui est technique ( les écrans, la lumière, le son etc.). Un acteur qui nous introduit dans l'histoire et nous accompagne un peu pendant la visite,  et deux autres acteurs qui incarneront les frères d'Arby. Un total de (5) personnes, au moins.
 
 ### Les éléments importants appliqués au projet
@@ -45,7 +45,7 @@ Ce qui est important pour ce public : Être activement entrainé dans l'univers 
 - **Conception spatiale** (quel parcours les visiteurs suivent-ils ?) : Ils commenceront à la réception, le premier salon, le second salon et enfin la salle finale. 
 - **Signaux visuels et sonores** : Quand le visiteur perd son âme les lumières deviennent rouge. Quand un visiteur regagne sa carte l'éclairage devient or.
 - **Interactivité et agentivité** (quelle action, quelle rétroaction : son, lumière, porte qui s'ouvre ?) : Ils peuvent jouer avec cartes, dés et jetons, jouer à des jeux numériques, obtenir des indices/infos etc. ainsi que les effets sonores et visuels lorsque tu perds ou regagne ta carte.
-- **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) :Les fils seront caché derrière des structure du décor et les capteurs/boutons seront incorporé à celui-ci.
+- **Technologie invisible** (comment cachez-vous fils, capteurs, ordinateurs ?) :Les fils seront caché derrière des structure du décor et les capteurs/boutons seront incorporé à celle-ci.
 - **Narration** (quelle est l'histoire ou le thème ?) : “Tu as été invité dans un nouvel établissement de jeux dirigé par deux frères mystérieux. Arrivée là, vous recevez des jetons et une carte avec votre nom inscrit dessus et devez maintenant partir à la découverte des différentes salles de l'établissement. 
 Au cours de votre visite vous devrez défier les deux frères en pariant vos jetons ou même votre carte. Mais attention, perdre celle-ci signifie céder votre âme aux deux frères, qui l’ajouteront à leur collection. Vous devenez alors un visiteur sans âme, prisonnier de l’établissement. Votre seule chance de récupérer votre identité sera de remporter le pari final.”
 
@@ -63,11 +63,11 @@ Vous retrouverez divertissement, exploration et interactivité.
 <img width="736" height="1308" alt="_ (11)" src="https://github.com/user-attachments/assets/62c65924-1205-49cd-82aa-7b913886cb81" />
 
 
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Casino vintage?/cyber arcade
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Casino vintage/cyber arcade
   <img width="529" height="72" alt="The Gamblers" src="https://github.com/user-attachments/assets/3d628bb9-ab69-4df3-9448-dd97163c5d6e" />
 <img width="478" height="83" alt="The Gamblers (1)" src="https://github.com/user-attachments/assets/e87a2136-b1fc-4fe0-bb36-51fcb6a2deed" />
 
-    - Quel est le lien avec le projet? Faire ressentir un environnement luxueux et mystérieux pour le premier salon et arcade des années 2000 dans le second 
+    - Quel est le lien avec le projet? Faire ressentir un environnement luxueux et mystérieux pour le premier salon et arcade des années 2000 dans le second.
 - Typographies (au moins 2 graisses, pour la signalisation et les consignes) : Cinzel decorative /Handjet: gras et régulier
     - Quel est le lien avec le projet? Elle donne une apparence luxueuse et ancienne/ elle rappelle les jeux-vidéos
 - Ambiance sonore et lumineuse : Ambiance plus jazz rétro 
@@ -134,15 +134,15 @@ relax dans la première salle. Ambiance plus électrique et futuriste dans la se
 | 50$ | Accès gratuit pendant un an |
 | 100$ | Abonnement a vie ( réservé au 50 premier) |
 
-- Promotion de la campagne (1 stratégie) : Créer une courte vidéos montrant assez de l'installation pour hook le viewer tout en laissant un mystère sur celle-ci et le diffuser sur des plateformes populaires telles que Twitter, Instagram, Tiktok ,etc. (pourquoi elle rejoint le public cible : Ce sont des plateformes qui rejoignent la démographie visé tout en permettant de présenter l'univers visuel.)
+- Promotion de la campagne (1 stratégie) : Créer une courte vidéos montrant assez de l'installation pour hook le viewer tout en laissant un mystère sur celle-ci et la diffuser sur des plateformes populaires telles que Twitter, Instagram, Tiktok ,etc. (pourquoi elle rejoint le public cible : Ce sont des plateformes qui rejoignent la démographie visé tout en permettant de présenter l'univers visuel.)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : Mon projet procure une expérience personnalisé a chaque visiteur.
-- Ce qui le distingue de la concurrence : Contrairement à une installation interactive classique les visiteurs participent et impactent activement leur expérience. (Par exemple : Il doivent résoudre des énigmes pour sortir de l'installation avec leur âme ).
-- Pourquoi il pourrait attirer des contributeurs : Le concept visuel est attrayant et le concept des cartes peut intéresser?
+- Ce qui rend le projet innovant : Mon projet procure une expérience personnalisé à chaque visiteur.
+- Ce qui le distingue de la concurrence : Contrairement à une installation interactive classique les visiteurs participent et impactent activement leur expérience. (Par exemple : Ils doivent résoudre des énigmes pour sortir de l'installation avec leur âme ).
+- Pourquoi il pourrait attirer des contributeurs : Le concept visuel est attrayant et le concept des cartes peut intéresser.
 
 ## 8. Sources et crédits
 
-- « Titre de l'image », par pinterest, [Source](lien), [Licence](lien)
+- Par pinterest
 - Contenu généré par IA : outil et version, requête utilisée : "peut tu me generer une maquette de: 1. le plan du lieu et parcours du visiteur, 2.le scenaro d'interaction;action du visiteur et la reaction de l'installation 3. le montage visuel de l'installation en siuation"
