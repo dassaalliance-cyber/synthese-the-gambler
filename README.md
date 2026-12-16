@@ -1,7 +1,7 @@
 # synthese-the-gambler
 THE GAMBLERS
 
-Phrase choc : ...
+Phrase choc : Ici, tout se joue. M
 
 - Type de projet : Installation immersive et interactive
 - Auteur : Hadassa Alliance
